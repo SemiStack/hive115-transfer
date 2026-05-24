@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+
+# Local runtime state. Never commit credentials or browser profiles.
+.config/
+config.json
+*.cookies
+*.token
+*.secret
+*.key
+*.pem
+
+# Packaged archives and temporary output.
+*.tar.gz
+*.tgz
+tmp/
+temp/
+.tmp/
+
+# Tool caches.
+.npm/
+.cache/
+
